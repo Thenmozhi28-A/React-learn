@@ -47,7 +47,7 @@ function Form() {
     register,
       handleSubmit,
       // watch,
-    formState: { errors },``
+    formState: { errors },
   } = useForm({
     resolver: yupResolver(FormSchema),
   });
